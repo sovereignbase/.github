@@ -6,9 +6,6 @@
 - Represent others’ positions accurately before criticizing them.
 - Keep discussion focused on the technology, architecture, and specifications.
 
-Strong disagreement is welcome.  
-Personal hostility is not.
-
 ## Unacceptable Behavior
 
 - Harassment, intimidation, or discriminatory language
